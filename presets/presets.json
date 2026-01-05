@@ -1,0 +1,169 @@
+[
+  {
+    "name": "城市主干道改造",
+    "category": "road",
+    "description": "适用于城市主干道改造项目，包含道路、绿化、路灯等元素",
+    "prompt_template": "professional architectural visualization of urban main road renovation, wide asphalt road with clear lane markings, modern streetlights on both sides, green vegetation and trees along the sidewalk, clean urban environment, daytime lighting, high quality, detailed, 8k, realistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.6,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "canny",
+      "controlnet_weight": 0.8
+    },
+    "tags": ["道路", "城市", "改造", "主干道"]
+  },
+  {
+    "name": "高速公路立交桥",
+    "category": "interchange",
+    "description": "适用于高速公路立交桥设计，强调结构准确性和视觉美感",
+    "prompt_template": "professional architectural visualization of highway interchange bridge, modern concrete structure, smooth curved ramps, multiple levels, clean engineering design, blue sky background, daytime, aerial view, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, damaged",
+    "default_params": {
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 8.0,
+      "denoise_strength": 0.5,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "depth",
+      "controlnet_weight": 0.9
+    },
+    "tags": ["立交", "桥梁", "高速公路", "结构"]
+  },
+  {
+    "name": "城市桥梁设计",
+    "category": "bridge",
+    "description": "适用于城市桥梁设计，包含桥面、护栏、照明等细节",
+    "prompt_template": "professional architectural visualization of urban bridge, modern bridge design, clean concrete and steel structure, elegant railings, modern streetlights, river or road below, daytime lighting, blue sky, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, old, damaged",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.6,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "canny",
+      "controlnet_weight": 0.85
+    },
+    "tags": ["桥梁", "城市", "设计", "结构"]
+  },
+  {
+    "name": "城市隧道入口",
+    "category": "tunnel",
+    "description": "适用于城市隧道入口设计，强调入口结构和周边环境",
+    "prompt_template": "professional architectural visualization of urban tunnel entrance, modern tunnel portal design, clean concrete structure, well-lit entrance, surrounding urban environment, daytime lighting, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, dark, unsafe",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.55,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "depth",
+      "controlnet_weight": 0.8
+    },
+    "tags": ["隧道", "入口", "城市", "结构"]
+  },
+  {
+    "name": "街景提升改造",
+    "category": "streetscape",
+    "description": "适用于街景提升改造项目，包含建筑立面、街道设施、绿化等",
+    "prompt_template": "professional architectural visualization of streetscape improvement, modern urban street, clean building facades, well-designed street furniture, green vegetation, modern streetlights, pedestrian-friendly design, daytime lighting, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, cluttered, messy",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.65,
+      "mode": "visual_first"
+    },
+    "workflow_template": {
+      "controlnet_enabled": false
+    },
+    "tags": ["街景", "改造", "城市", "提升"]
+  },
+  {
+    "name": "人行天桥设计",
+    "category": "bridge",
+    "description": "适用于人行天桥设计，强调人性化设计和美观性",
+    "prompt_template": "professional architectural visualization of pedestrian bridge, modern design, elegant structure, clean railings, well-lit, surrounding urban environment, daytime, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, unsafe",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.6,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "canny",
+      "controlnet_weight": 0.8
+    },
+    "tags": ["天桥", "人行", "桥梁", "设计"]
+  },
+  {
+    "name": "城市快速路",
+    "category": "road",
+    "description": "适用于城市快速路设计，强调交通流畅性和现代感",
+    "prompt_template": "professional architectural visualization of urban expressway, wide multi-lane road, clear lane markings, modern guardrails, green median strip, surrounding urban landscape, daytime lighting, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, traffic jam",
+    "default_params": {
+      "width": 1024,
+      "height": 768,
+      "num_inference_steps": 25,
+      "guidance_scale": 7.5,
+      "denoise_strength": 0.6,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "canny",
+      "controlnet_weight": 0.85
+    },
+    "tags": ["快速路", "道路", "城市", "交通"]
+  },
+  {
+    "name": "环形立交",
+    "category": "interchange",
+    "description": "适用于环形立交设计，强调圆形结构和多层次设计",
+    "prompt_template": "professional architectural visualization of roundabout interchange, circular design, multiple levels, smooth curved ramps, modern concrete structure, aerial view, blue sky, daytime, high quality, detailed, 8k, photorealistic",
+    "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoon, painting, sketch, damaged",
+    "default_params": {
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 30,
+      "guidance_scale": 8.0,
+      "denoise_strength": 0.5,
+      "mode": "strict_layout"
+    },
+    "workflow_template": {
+      "controlnet_enabled": true,
+      "controlnet_type": "depth",
+      "controlnet_weight": 0.9
+    },
+    "tags": ["立交", "环形", "设计", "结构"]
+  }
+]
+
